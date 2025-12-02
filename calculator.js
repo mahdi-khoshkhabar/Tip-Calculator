@@ -1,10 +1,16 @@
+const btnEl = document.getElementById("calculate");
+const billInput = document.getElementById("bill");
+const tipInput = document.getElementById("tip");
+const totalSpan = document.getElementById("total");
+
 function calculateTotal() {
-    let bill = +document.getElementById("bill-amount").value;
-    let tipPercent = +document.getElementById("tip-percentage").value;
+  const billValue = billInput.value;
 
-    let tip = bill / 100 * tipPercent;
+  const tipValue = tipInput.value;
 
-    let total = bill + tip;
+  const totalValue = billValue * (1 + tipValue / 100);
 
-    document.getElementById("total").innerHTML = total;
+  totalSpan.innerText = totalValue.toFixed(2);
 }
+
+btnEl.addEventListener("click", calculateTotal);

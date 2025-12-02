@@ -13,22 +13,18 @@
     <section class="container">
         <h1>Tip Calculator</h1>
         <p>Enter the bill amount and tip percentage to calculate the total.</p>
-        <form action="" method="get" class="inputs">
-            <label for="bill">Bill amount:</label>
-            <input type="number" id="bill" name="bill" class="num_input">
-            <br>
-            <label for="tip-percentage">Tip percentage:</label>
-            <input type="number" id="tip" name="tip" class="num_input">
-        </form>
+        <label for="bill">Bill amount:</label>
+        <input type="number" id="bill" name="bill" class="num_input">
         <br>
-        <button type="button" onclick="calculateTotal()" class="button">
-            CALCULATE
+        <label for="tip-percentage">Tip percentage:</label>
+        <input type="number" id="tip" name="tip" class="num_input">
+        <br>
+        <button id="calculate">
+            calculate
         </button>
         <br>
-        <div class="answer_section">
-            <label for="total">Total: </label>
-            <span id="total">test</span>
-        </div>
+        <label for="total">Total: </label>
+        <span id="total"></span>
         <script src="./calculator.js"></script>
     </section>
 </body>
